@@ -1,3 +1,6 @@
+
+import { Link } from 'react-router-dom'
+
 const destinations = [
     {
         number: '01',
@@ -27,9 +30,11 @@ const destinations = [
 
 export default function FeaturedDestinations() {
     return (
-        <section className="bg-[#E9DCC2] px-6 py-24 md:px-12 lg:px-20">
+        <section
+            id="destinations"
+            className="scroll-mt-20 bg-[#E9DCC2] px-6 py-24 md:px-12 lg:px-20"
+        >
             <div className="mx-auto max-w-7xl">
-
                 <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
                     <div>
                         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-[#956838]">
@@ -54,6 +59,7 @@ export default function FeaturedDestinations() {
                                 <img
                                     src={destination.image}
                                     alt={destination.name}
+                                    loading="lazy"
                                     className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                                 />
 
@@ -75,17 +81,25 @@ export default function FeaturedDestinations() {
                                     {destination.description}
                                 </p>
 
-                                <a
-                                    href="/destinations"
+                                <Link
+                                    to="/destinations"
                                     className="mt-5 inline-flex items-center gap-3 border-b border-[#956838] pb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#5A4527] transition-all hover:gap-5"
                                 >
                                     Discover destination <span>→</span>
-                                </a>
+                                </Link>
                             </div>
                         </article>
                     ))}
                 </div>
 
+                <div className="mt-14 text-center">
+                    <Link
+                        to="/destinations"
+                        className="inline-flex items-center gap-4 border border-[#5A4527] px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#5A4527] transition hover:bg-[#5A4527] hover:text-[#F5F0E5]"
+                    >
+                        Explore all destinations <span>→</span>
+                    </Link>
+                </div>
             </div>
         </section>
     )

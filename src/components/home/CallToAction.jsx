@@ -22,7 +22,7 @@ export default function CallToAction() {
 
                 <Link
                     to="/destinations"
-                    className="mt-9 inline-flex bg-[#F5F0E5] px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#161007] transition hover:bg-[#E9DCC2]"
+                    className="mt-9 inline-flex bg-[#e3c687] px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#161007] transition hover:bg-[#E9DCC2]"
                 >
                     Start exploring <span className="ml-3">→</span>
                 </Link>

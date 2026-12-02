@@ -1,5 +1,6 @@
 
 import Navbar from '../layout/Navbar'
+import { Link } from 'react-router-dom'
 
 function Hero() {
     return (
@@ -35,12 +36,12 @@ function Hero() {
                     </p>
 
                     <div className="mt-10 flex flex-wrap items-center gap-5">
-                        <a
-                            href="#destinations"
-                            className="bg-[#E9DCC2] px-8 py-4 text-[11px] tracking-[0.15em] text-[#161007] transition hover:bg-white"
+                        <Link
+                            to="/destinations"
+                            className="bg-[#ceb88d] px-8 py-4 text-[11px] tracking-[0.15em] text-[#161007] transition hover:bg-white"
                         >
                             EXPLORE DESTINATIONS
-                        </a>
+                        </Link>
 
                         <a
                             href="#experiences"
