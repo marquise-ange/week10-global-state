@@ -1,13 +1,18 @@
+
 export default function DiscoverSection() {
     return (
-        <section className="bg-[#161007] px-6 py-24 text-[#F5F0E5] md:px-12 lg:px-20">
+        <section
+            id="about"
+            className="scroll-mt-20 bg-[#161007] px-6 py-24 text-[#F5F0E5] md:px-12 lg:px-20"
+        >
             <div className="mx-auto grid max-w-7xl items-center gap-14 md:grid-cols-2">
 
-                <div className="relative">
+                <div className="group relative overflow-hidden">
                     <img
                         src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85"
                         alt="Golden sunrise over a beautiful natural landscape"
-                        className="h-[450px] w-full object-cover md:h-[560px]"
+                        loading="lazy"
+                        className="h-[450px] w-full object-cover transition duration-700 group-hover:scale-105 md:h-[560px]"
                     />
 
                     <p className="absolute bottom-5 left-5 bg-[#F5F0E5] px-5 py-3 text-[10px] uppercase tracking-[0.2em] text-[#5A4527]">
