@@ -1,11 +1,27 @@
 
+import { Routes, Route } from 'react-router-dom'
+
+import HomePage from './pages/HomePage'
+import DestinationsPage from './pages/DestinationsPage'
+import ExperiencesPage from './pages/ExperiencesPage'
+import ItineraryPage from './pages/ItineraryPage'
+import BudgetPage from './pages/BudgetPage'
+import CheckoutPage from './pages/CheckoutPage'
+import LoginPage from './pages/LoginPage'
+import RegisterPage from './pages/RegisterPage'
+
 function App() {
   return (
-    <div className="min-h-screen bg-green-900 flex items-center justify-center">
-      <h1 className="text-4xl font-bold text-white">
-        Rwanda Explorer Trips
-      </h1>
-    </div>
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/destinations" element={<DestinationsPage />} />
+      <Route path="/experiences" element={<ExperiencesPage />} />
+      <Route path="/itinerary" element={<ItineraryPage />} />
+      <Route path="/budget" element={<BudgetPage />} />
+      <Route path="/checkout" element={<CheckoutPage />} />
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/register" element={<RegisterPage />} />
+    </Routes>
   )
 }
 
